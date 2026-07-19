@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  /* Deep tech slate palette matching the mockup's branding */
+  --color-primary: #0066ff;
+  --color-primary-light: #4d94ff;
+  --color-primary-dark: #0047b3;
+  --color-success: #00e0b3;
+  --color-background-dark: #0a0a0c;
+  --color-surface-dark: #131317;
+  --color-card-dark: #1b1b1f;
+  --color-card-border: rgba(0, 102, 255, 0.1);
+  --color-card-border-hover: rgba(0, 102, 255, 0.4);
+}
+
+@layer utilities {
+  .tech-grid {
+    background-image: linear-gradient(rgba(0, 102, 255, 0.02) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0, 102, 255, 0.02) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}

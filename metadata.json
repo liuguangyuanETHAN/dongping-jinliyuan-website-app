@@ -1,0 +1,6 @@
+{
+  "name": "东平金利源机动车检测中心",
+  "description": "专业、高效的机动车安全技术检验、尾气排放检测及车辆登记代办服务数字化概念演示网站。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
